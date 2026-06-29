@@ -1,0 +1,137 @@
+/* Selector de elemento */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Selector de elemento */
+header {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 20px; /* box model: espacio interno */
+}
+
+/* Selector de elemento */
+nav {
+  background-color: #1b1b1b;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Selector descendiente: enlaces dentro de nav */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px; /* box model: espacio externo */
+  font-weight: bold;
+}
+
+/* Pseudo-clase */
+nav a:hover {
+  color: #4caf50;
+}
+/* Selector de elemento */
+section {
+  padding: 30px;
+  text-align: center;
+}
+
+/* Selector de elemento */
+h2 {
+  color: #2e7d32;
+}
+
+
+/* Selector de clase: tarjetas de servicios (box model completo) */
+.card {
+  border: 1px solid #ccc;
+  margin: 15px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 6px;
+  background-color: #f4f4f4;
+}
+
+/* Selector de clase + posicionamiento */
+h3 {
+  position: relative; /* el badge se posiciona en base a este elemento */
+}
+
+.badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #4caf50;
+  color: white;
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+/* Selector de elemento */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 8px 0;
+}
+
+/* Tabla */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #4caf50;
+  color: white;
+}
+
+/* Formulario - box model en inputs */
+form {
+  display: inline-block;
+  text-align: left;
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 300px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+/* Footer */
+footer {
+  background-color: #1b1b1b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
